@@ -1,0 +1,178 @@
+{
+  "total_packages_delivered": 10,
+  "total_delayed_deliveries": 10,
+  "packages": [
+    {
+      "package_id": "P1",
+      "warehouse_id": "W1",
+      "priority": "high",
+      "assigned_agent_id": "A1",
+      "assigned_agent_name": "Ravi",
+      "distance_agent_to_warehouse": 1.41,
+      "distance_warehouse_to_destination": 4.24,
+      "total_distance_for_package": 5.66,
+      "delay_minutes": 1
+    },
+    {
+      "package_id": "P4",
+      "warehouse_id": "W2",
+      "priority": "high",
+      "assigned_agent_id": "A3",
+      "assigned_agent_name": "Aman",
+      "distance_agent_to_warehouse": 2.24,
+      "distance_warehouse_to_destination": 3.61,
+      "total_distance_for_package": 5.84,
+      "delay_minutes": 1
+    },
+    {
+      "package_id": "P7",
+      "warehouse_id": "W3",
+      "priority": "high",
+      "assigned_agent_id": "A4",
+      "assigned_agent_name": "Priya",
+      "distance_agent_to_warehouse": 1.41,
+      "distance_warehouse_to_destination": 2.83,
+      "total_distance_for_package": 4.24,
+      "delay_minutes": 3
+    },
+    {
+      "package_id": "P2",
+      "warehouse_id": "W1",
+      "priority": "medium",
+      "assigned_agent_id": "A1",
+      "assigned_agent_name": "Ravi",
+      "distance_agent_to_warehouse": 1.41,
+      "distance_warehouse_to_destination": 5.1,
+      "total_distance_for_package": 6.51,
+      "delay_minutes": 2
+    },
+    {
+      "package_id": "P5",
+      "warehouse_id": "W2",
+      "priority": "medium",
+      "assigned_agent_id": "A3",
+      "assigned_agent_name": "Aman",
+      "distance_agent_to_warehouse": 2.24,
+      "distance_warehouse_to_destination": 3.16,
+      "total_distance_for_package": 5.4,
+      "delay_minutes": 2
+    },
+    {
+      "package_id": "P8",
+      "warehouse_id": "W3",
+      "priority": "medium",
+      "assigned_agent_id": "A4",
+      "assigned_agent_name": "Priya",
+      "distance_agent_to_warehouse": 1.41,
+      "distance_warehouse_to_destination": 1.41,
+      "total_distance_for_package": 2.83,
+      "delay_minutes": 2
+    },
+    {
+      "package_id": "P10",
+      "warehouse_id": "W2",
+      "priority": "medium",
+      "assigned_agent_id": "A3",
+      "assigned_agent_name": "Aman",
+      "distance_agent_to_warehouse": 2.24,
+      "distance_warehouse_to_destination": 5.1,
+      "total_distance_for_package": 7.34,
+      "delay_minutes": 1
+    },
+    {
+      "package_id": "P3",
+      "warehouse_id": "W1",
+      "priority": "low",
+      "assigned_agent_id": "A1",
+      "assigned_agent_name": "Ravi",
+      "distance_agent_to_warehouse": 1.41,
+      "distance_warehouse_to_destination": 2.24,
+      "total_distance_for_package": 3.65,
+      "delay_minutes": 5
+    },
+    {
+      "package_id": "P6",
+      "warehouse_id": "W2",
+      "priority": "low",
+      "assigned_agent_id": "A3",
+      "assigned_agent_name": "Aman",
+      "distance_agent_to_warehouse": 2.24,
+      "distance_warehouse_to_destination": 4.47,
+      "total_distance_for_package": 6.71,
+      "delay_minutes": 1
+    },
+    {
+      "package_id": "P9",
+      "warehouse_id": "W3",
+      "priority": "low",
+      "assigned_agent_id": "A4",
+      "assigned_agent_name": "Priya",
+      "distance_agent_to_warehouse": 1.41,
+      "distance_warehouse_to_destination": 5.0,
+      "total_distance_for_package": 6.41,
+      "delay_minutes": 5
+    }
+  ],
+  "ascii_routes": [
+    "Agent A1 -> Warehouse W1 -> Destination P1",
+    "Agent A3 -> Warehouse W2 -> Destination P4",
+    "Agent A4 -> Warehouse W3 -> Destination P7",
+    "Agent A1 -> Warehouse W1 -> Destination P2",
+    "Agent A3 -> Warehouse W2 -> Destination P5",
+    "Agent A4 -> Warehouse W3 -> Destination P8",
+    "Agent A3 -> Warehouse W2 -> Destination P10",
+    "Agent A1 -> Warehouse W1 -> Destination P3",
+    "Agent A3 -> Warehouse W2 -> Destination P6",
+    "Agent A4 -> Warehouse W3 -> Destination P9"
+  ],
+  "agent_performance": [
+    {
+      "agent_id": "A1",
+      "agent_name": "Ravi",
+      "packages_delivered": 3,
+      "total_distance": 15.82,
+      "total_delay_minutes": 8,
+      "efficiency_score": 5.27
+    },
+    {
+      "agent_id": "A2",
+      "agent_name": "Neha",
+      "packages_delivered": 0,
+      "total_distance": 0.0,
+      "total_delay_minutes": 0,
+      "efficiency_score": null
+    },
+    {
+      "agent_id": "A3",
+      "agent_name": "Aman",
+      "packages_delivered": 4,
+      "total_distance": 25.28,
+      "total_delay_minutes": 5,
+      "efficiency_score": 6.32
+    },
+    {
+      "agent_id": "A4",
+      "agent_name": "Priya",
+      "packages_delivered": 3,
+      "total_distance": 13.49,
+      "total_delay_minutes": 10,
+      "efficiency_score": 4.5
+    },
+    {
+      "agent_id": "A5",
+      "agent_name": "Karan",
+      "packages_delivered": 0,
+      "total_distance": 0.0,
+      "total_delay_minutes": 0,
+      "efficiency_score": null
+    }
+  ],
+  "best_performing_agent": {
+    "agent_id": "A4",
+    "agent_name": "Priya",
+    "packages_delivered": 3,
+    "total_distance": 13.49,
+    "total_delay_minutes": 10,
+    "efficiency_score": 4.5
+  }
+}
